@@ -192,7 +192,6 @@
 
 **Бизнес- и системный анализ**
 
-- [Обзор проекта](docs/project_overview.md)
 - [Процесс AS-IS](docs/as_is_process.md)
 - [Процесс TO-BE](docs/to_be_process.md)
 - [Анализ стейкхолдеров](docs/stakeholders.md)
